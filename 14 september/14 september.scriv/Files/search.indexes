@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SearchIndexes Version="1.0">
+    <Documents>
+        <Document ID="42C2EF81-7014-4C3E-9D70-1BF8D276431F">
+            <Title>Poem</Title>
+        </Document>
+        <Document ID="4932ADF5-4830-4F93-B379-8453C7BA9ABA">
+            <Title>Poetry Manuscript Format</Title>
+            <Text>POETRY MANUSCRIPT FORMAT
+About This Template
+Although Scrivener is generally suited to large text projects, it can also be used to format shorter works such as poems. In this template, you write your poem in the “Poem” document in the binder, and then use File &gt; Compile… to have your poem compiled to a standard submission format with your name, address and line count automatically placed at the top of the page.
+How To Use This Template
+Edit the “Page Header” document inside the “Front Matter” folder to contain the correct information. The text in this document will appear at the top of the first page of the compiled poem manuscript.
+
+Write your poem in the “Poem” document. By default, line numbers are set to be shown at the side of the editor. This can be turned off using View &gt; Text Editing &gt; Show Line Numbers. In the same menu you can also set the margin numbers to count every line rather than every fifth line if you prefer.
+
+The line count in the “Page Header” document is achieved using the document variable “&lt;$linecount&gt;” and assigning a document link to it that points to the “Poem” document. When compiled, the “&lt;$linecount&gt;” variable gets replaced with the number of lines in the linked “Poem” document.
+
+Compile your manuscript into a standard poetry manuscript format by selecting File &gt; Compile…
+
+To change the font of the compiled document, at the top of the “Section Layouts” pane in the centre of the Compile panel, change the “Font” setting.
+Sample Document
+See the “Sample Poem MS” PDF file in the Research folder for an example of a document that has been created using this template.
+Final Note
+Scrivener project templates are flexible and are not intended to restrict you to a particular workflow. You can change, delete or move the files and folders contained in the template to suit how you work.
+
+Like all templates in Scrivener, this project was originally created from the “Blank” template. We’ve simply added a few folders and set everything up in ways that should be useful to poetry writers. Everything you can do with this project, you could equally do by creating a “Blank” project and setting it up yourself.
+
+You can create your own templates by setting up a skeletal project with the files, folders and settings you would like to use for new projects and using File &gt; Save As Template…</Text>
+        </Document>
+        <Document ID="8D3EDFBD-8A7C-462C-8873-62A4508F81A0">
+            <Title>Front Matter</Title>
+        </Document>
+        <Document ID="97548533-DECA-46EB-866E-F42BBBCEFC1C">
+            <Title>Sample Poem MS</Title>
+            <Text> Mr. N. Onsenz                              8 lines
+ 46 Upsidown Street
+ Poetry Corner
+ Phone number
+ email@address.com
+
+THE HOUSE TEN THOUSAND MILES AWAY
+
+I saw a great big, tiny house
+Ten thousand miles away.
+And to my view 'twas out of sight
+
+         Last night, the other day.
+
+The walls projected inward,
+The front door round the back.
+Alone it stood between two more.
+
+         The walls were whitewashed black.
+</Text>
+        </Document>
+        <Document ID="B216F7F7-EAD4-4078-B007-59B59157742C">
+            <Title>Page Header</Title>
+            <Synopsis>Title page to the manuscript.</Synopsis>
+            <Text>
+abhis
+Your address
+
+
+
+Your phone number
+Your e-mail address
+&lt;$linecount&gt; lines
+
+
+
+
+
+
+14 september</Text>
+            <Notes>Name and address information is taken from the Author Information settings in File &gt; Options… when the project is created.
+
+Feel free to edit the text of the page header as required.</Notes>
+        </Document>
+    </Documents>
+</SearchIndexes>

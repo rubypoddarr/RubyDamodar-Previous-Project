@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ScrivenerProject Template="No" Version="2.0" Identifier="C024D897-7D91-4153-9D3D-F8317224F32A" Creator="SCRWIN-3.1.5.1" Device="ABHISHEK001" Modified="2025-01-25 15:25:22 +0530" ModID="7551E3CE-28A1-4FF6-B991-35EAF69B3F08">
+    <Binder>
+        <BinderItem UUID="4932ADF5-4830-4F93-B379-8453C7BA9ABA" Type="Text" Created="2016-08-11 19:27:49 +0530" Modified="2021-03-03 09:47:39 +0530">
+            <Title>Poetry Manuscript Format</Title>
+            <MetaData>
+                <IncludeInCompile>Yes</IncludeInCompile>
+                <IconFileName>Information.tiff</IconFileName>
+            </MetaData>
+            <TextSettings>
+                <TextSelection>0,0</TextSelection>
+            </TextSettings>
+        </BinderItem>
+        <BinderItem UUID="B4281C3D-EEEC-4DA4-95CA-DF049F34260E" Type="DraftFolder" Created="2016-08-11 19:27:49 +0530" Modified="2016-08-11 19:27:49 +0530">
+            <Title>Poetry Manuscript</Title>
+            <MetaData/>
+            <CorkboardAndOutliner>
+                <SelectedSubdocumentUUIDs>42C2EF81-7014-4C3E-9D70-1BF8D276431F</SelectedSubdocumentUUIDs>
+                <CorkboardSettings>
+                    <Arrangement>Linear</Arrangement>
+                </CorkboardSettings>
+            </CorkboardAndOutliner>
+            <Children>
+                <BinderItem UUID="42C2EF81-7014-4C3E-9D70-1BF8D276431F" Type="Text" Created="2016-08-11 19:27:49 +0530" Modified="2021-03-02 12:17:17 +0530">
+                    <Title>Poem</Title>
+                    <MetaData>
+                        <StatusID>2</StatusID>
+                        <IncludeInCompile>Yes</IncludeInCompile>
+                    </MetaData>
+                    <TextSettings>
+                        <TextSelection>0,0</TextSelection>
+                    </TextSettings>
+                    <Bookmarks>
+                        <Bookmark BinderUUID="B216F7F7-EAD4-4078-B007-59B59157742C">Page Header</Bookmark>
+                    </Bookmarks>
+                </BinderItem>
+            </Children>
+        </BinderItem>
+        <BinderItem UUID="8D3EDFBD-8A7C-462C-8873-62A4508F81A0" Type="Folder" Created="2016-08-11 19:49:32 +0530" Modified="2021-03-02 12:17:17 +0530">
+            <Title>Front Matter</Title>
+            <MetaData>
+                <IncludeInCompile>Yes</IncludeInCompile>
+                <IconFileName>Front Matter.tiff</IconFileName>
+            </MetaData>
+            <TextSettings>
+                <TextSelection>0,0</TextSelection>
+            </TextSettings>
+            <Children>
+                <BinderItem UUID="B216F7F7-EAD4-4078-B007-59B59157742C" Type="Text" Created="2016-08-11 19:27:49 +0530" Modified="2025-01-25 15:25:12 +0530">
+                    <Title>Page Header</Title>
+                    <MetaData>
+                        <IncludeInCompile>Yes</IncludeInCompile>
+                        <SectionType>6A9DDFE7-1972-468F-B30A-251FA47A6C04</SectionType>
+                    </MetaData>
+                    <TextSettings>
+                        <TextSelection>182,0</TextSelection>
+                    </TextSettings>
+                </BinderItem>
+            </Children>
+        </BinderItem>
+        <BinderItem UUID="085EDF62-12FB-4902-8BF1-9690F4751334" Type="ResearchFolder" Created="2016-08-11 19:27:49 +0530" Modified="2016-08-11 19:27:49 +0530">
+            <Title>Research</Title>
+            <MetaData/>
+            <Children>
+                <BinderItem UUID="97548533-DECA-46EB-866E-F42BBBCEFC1C" Type="PDF" Created="2021-03-01 11:58:47 +0530" Modified="2021-03-03 09:42:20 +0530">
+                    <Title>Sample Poem MS</Title>
+                    <MetaData>
+                        <IncludeInCompile>Yes</IncludeInCompile>
+                        <FileExtension>pdf</FileExtension>
+                    </MetaData>
+                    <MediaSettings>
+                        <CurrentPDFPage>1</CurrentPDFPage>
+                    </MediaSettings>
+                </BinderItem>
+            </Children>
+        </BinderItem>
+        <BinderItem UUID="2B3715E9-255E-4B12-AC39-7B9EEB859AEE" Type="TrashFolder" Created="2016-08-11 19:27:49 +0530" Modified="2016-08-11 19:27:49 +0530">
+            <Title>Trash</Title>
+            <MetaData/>
+        </BinderItem>
+    </Binder>
+    <Collections>
+        <Collection Type="Binder" ID="B2518D9E-7284-4625-8391-B55AC213D66C" Color="0.941176 0.937255 0.956863">
+            <Title>Binder</Title>
+        </Collection>
+        <Collection Type="RecentSearch" ID="C46805FD-0308-454F-90FF-B9FDA2D57E21" Color="0.901961 0.901961 0.980392">
+            <Title>Search Results</Title>
+            <SearchSettings Operator="Any" Type="All" Scope="All" CompileSetting="All" CaseSensitive="No" IgnoreDiacritics="No"></SearchSettings>
+        </Collection>
+    </Collections>
+    <SectionTypes>
+        <TypeDefinitions>
+            <Type ID="7C63E823-3890-42FE-98C8-8DEC40E73699">Group</Type>
+            <Type ID="277463ED-BC66-4375-96DF-0BD5B9FC6720">Text</Type>
+            <Type ID="6A9DDFE7-1972-468F-B30A-251FA47A6C04">Header</Type>
+        </TypeDefinitions>
+        <LevelTypes>
+            <Folders>
+                <Type>7C63E823-3890-42FE-98C8-8DEC40E73699</Type>
+            </Folders>
+            <Containers>
+                <Type>277463ED-BC66-4375-96DF-0BD5B9FC6720</Type>
+            </Containers>
+            <Files>
+                <Type>277463ED-BC66-4375-96DF-0BD5B9FC6720</Type>
+            </Files>
+        </LevelTypes>
+    </SectionTypes>
+    <LabelSettings>
+        <Title>Label</Title>
+        <DefaultLabelID>-1</DefaultLabelID>
+        <Labels>
+            <Label ID="-1">No Label</Label>
+            <Label ID="3" Color="0.993500 0.701213 0.732586">Red</Label>
+            <Label ID="4" Color="0.995422 0.790951 0.652384">Orange</Label>
+            <Label ID="5" Color="0.997726 0.892729 0.652567">Yellow</Label>
+            <Label ID="6" Color="0.715862 0.948714 0.697688">Green</Label>
+            <Label ID="7" Color="0.702312 0.888273 0.974258">Blue</Label>
+            <Label ID="8" Color="0.957565 0.766751 0.999619">Purple</Label>
+        </Labels>
+    </LabelSettings>
+    <StatusSettings>
+        <Title>Status</Title>
+        <DefaultStatusID>-1</DefaultStatusID>
+        <StatusItems>
+            <Status ID="-1">No Status</Status>
+            <Status ID="1">To Do</Status>
+            <Status ID="2">First Draft</Status>
+            <Status ID="3">Revised Draft</Status>
+            <Status ID="4">Final Draft</Status>
+            <Status ID="5">Done</Status>
+        </StatusItems>
+    </StatusSettings>
+    <ProjectTargets Notify="No">
+        <DraftTarget Type="Words" CountIncludedOnly="Yes" CurrentCompileGroupOnly="Yes" Deadline="2025-01-25 15:25:12 +0530" IgnoreDeadline="Yes">0</DraftTarget>
+        <SessionTarget Type="Words" CountDraftOnly="Yes" AllowNegatives="Yes" ResetType="Time" ResetTime="00:00" DeterminedFromDeadline="No" CanWriteOnDeadlineDate="No" WritingDays="">0</SessionTarget>
+        <PreviousSession Words="0" Characters="0" Date="2025-01-25 15:25:22 +0530"/>
+    </ProjectTargets>
+    <RecentWritingHistory Date="2025-01-25 00:00:00 +0530">
+        <DraftWordCount>0</DraftWordCount>
+        <DraftCharCount>0</DraftCharCount>
+        <OtherWordCount>0</OtherWordCount>
+        <OtherCharCount>0</OtherCharCount>
+    </RecentWritingHistory>
+    <PrintSettings PaperSize="595.0,842.0" LeftMargin="72.0" RightMargin="72.0" TopMargin="90.0" BottomMargin="90.0" PaperType="iso-a4" Orientation="Portrait" HorizontalPagination="Clip" VerticalPagination="Auto" ScaleFactor="1.0" HorizontallyCentered="Yes" VerticallyCentered="Yes" Collates="Yes" PagesAcross="1" PagesDown="1"/>
+</ScrivenerProject>
